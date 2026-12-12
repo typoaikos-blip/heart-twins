@@ -7,7 +7,7 @@ As allowed by the course rules, I used an AI assistant (Claude, Anthropic) durin
 - Helped draft parts of the report text, the Stage 5 case study, the 2030 essay and the Model Card.
 - Helped debug issues found while running the pipeline.
 
-## My own work (Ersultan, IT2-2309)
+## My own work (Zhebegenov Ersultan, IT2-2309)
 - Chose the project variant (4, Digital Patient Twins) and the dataset (UCI Heart Disease from Kaggle).
 - Ran and reproduced every stage in Google Colab: trained the model, ran the tests (11 passed), rebuilt the report.
 - Checked the results and the figures against the report.

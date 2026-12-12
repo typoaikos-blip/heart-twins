@@ -11,7 +11,7 @@ from reportlab.platypus import Image, KeepTogether, PageBreak, Paragraph, Simple
 
 from src.data import FIG_DIR, RES_DIR, ROOT
 
-STUDENT = "Student: Ersultan   Group: IT2-2309   Repository: github.com/typoaikos-blip/heart-twins"
+STUDENT = "Student: Zhebegenov Ersultan   Group: IT2-2309   Repository: github.com/typoaikos-blip/heart-twins"
 
 J = lambda f: json.loads((RES_DIR / f).read_text())  # noqa: E731
 s0, s1, s2, s2b, s3, s4 = (J(f) for f in ["eda.json", "stage1.json", "stage2.json", "stage2b.json", "stage3.json",
