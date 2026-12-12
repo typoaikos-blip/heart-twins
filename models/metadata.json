@@ -1,6 +1,6 @@
 {
   "model_version": "1.0.0",
-  "trained_at": "2026-12-12T08:07:20+00:00",
+  "trained_at": "2026-12-12T09:30:55+00:00",
   "threshold": 0.5,
   "features": [
     "age",
