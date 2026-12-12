@@ -99,3 +99,9 @@ Every released model = an immutable Docker image tag (`heart-twins-api:<semver>`
 | 3 | Sensitivity women 0.66 vs men 0.87; removing sex does not fix it (proxy AUC 0.68). Reweighing closes the TPR gap at −2 pp accuracy. |
 | 4 | FastAPI + Docker + 11 tests + CI + MLflow; population drift detected by week 2 (AUC 0.90 → 0.71); concept drift invisible to PSI. |
 | 5 | Case: Epic Sepsis Model external validation; essay: the project in 2030. |
+
+## Demo
+
+Live demo at the viva: start the API (uvicorn app.main:app --port 8000), open /docs,
+call /health and /predict, and show that invalid input returns 422.
+The same checks run automatically in CI (job build: container smoke test).
