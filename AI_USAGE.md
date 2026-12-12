@@ -14,6 +14,6 @@ assistant (Claude, Anthropic).
 - [x] Chose the variant and the dataset (UCI Heart Disease).
 - [x] Ran the project in Google Colab: trained the model, ran the tests (11 passed), rebuilt the report.
 - [x] Created the GitHub repository and pushed the project; checked the CI pipeline.
-- [x] Recorded the API demo video.
+- [ ] Recorded the API demo video.
 - [x] Studied every stage and prepared the viva (silhouette vs null model, beta in VAE, equal opportunity,
       calibrated PSI threshold).
