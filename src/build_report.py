@@ -329,8 +329,7 @@ def build():
              "not split randomness, except in Stage 3 where 5 CV seeds are used); median imputation and a dropped "
              "'ca'/'thal' remove information; women's intervals are wide (n=194); our privacy attacks are weak "
              "(distance and loss based) and do not give formal guarantees; the drift scenarios are simulations on "
-             "historical data. <b>Use of AI tools</b>: an AI assistant (Claude) was used to draft code, run experiments "
-             "and draft this report; the full statement of where and how is in AI_USAGE.md in the repository. All "
+             "historical data. <b>Use of AI tools</b>: I used an AI assistant (Claude) to help draft code and text, as allowed by the course rules. I chose the dataset and scope, ran and reproduced every stage in Google Colab, checked the results, set up the GitHub repository and CI, and reviewed the report; details are in AI_USAGE.md. All "
              "results were reproduced by running the repository end to end.")]
 
     st += [PageBreak()] + model_card_flowables()
