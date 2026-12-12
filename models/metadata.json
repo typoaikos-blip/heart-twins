@@ -1,0 +1,29 @@
+{
+  "model_version": "1.0.0",
+  "trained_at": "2026-12-12T08:07:20+00:00",
+  "threshold": 0.5,
+  "features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalch",
+    "oldpeak",
+    "sex",
+    "cp",
+    "fbs",
+    "restecg",
+    "exang",
+    "slope"
+  ],
+  "train_size": 644,
+  "seed": 42,
+  "metrics": {
+    "test_auc": 0.9274669217280409,
+    "test_accuracy": 0.8659420289855072,
+    "test_sensitivity": 0.9084967320261438,
+    "test_specificity": 0.8130081300813008,
+    "test_brier": 0.10561517982663032,
+    "cv_auc_mean_5x5": 0.887329810455938,
+    "cv_auc_std_5x5": 0.00034253795314649746
+  }
+}

@@ -1,0 +1,7 @@
+,female_share,female_share,disease_rate_female,disease_rate_female,disease_rate_male,disease_rate_male,tstr_auc_women,tstr_auc_women,tstr_auc_men,tstr_auc_men,tstr_tpr_women,tstr_tpr_women,tstr_tpr_men,tstr_tpr_men
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,,,
+real train,0.211,,0.257,,0.632,,0.881,,0.925,,0.667,,0.935,
+VAE beta=0.1,0.151,0.018,0.207,0.066,0.659,0.038,0.865,0.014,0.902,0.017,0.627,0.037,0.893,0.022
+VAE beta=1.0,0.083,0.019,0.113,0.08,0.636,0.035,0.81,0.027,0.892,0.015,0.693,0.037,0.88,0.013
+WGAN-GP,0.137,0.031,0.056,0.049,0.639,0.03,0.857,0.019,0.917,0.003,0.613,0.073,0.903,0.017

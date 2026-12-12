@@ -1,0 +1,10 @@
+alpha,age,trestbps,chol,thalch,oldpeak,sex,cp,fbs,restecg,exang,slope,y,p_disease_decoder
+0.0,40.0,123.0,226.0,165.0,-0.0,Male,atypical angina,FALSE,normal,FALSE,missing,0,0.015
+0.125,42.0,123.0,224.0,162.0,-0.0,Male,atypical angina,FALSE,normal,FALSE,missing,0,0.025
+0.25,44.0,123.0,224.0,159.0,0.0,Male,atypical angina,FALSE,normal,FALSE,missing,0,0.042
+0.375,47.0,123.0,223.0,155.0,0.0,Male,atypical angina,FALSE,normal,FALSE,missing,0,0.076
+0.5,50.0,123.0,224.0,149.0,0.0,Male,asymptomatic,FALSE,normal,FALSE,missing,0,0.152
+0.625,53.0,124.0,224.0,144.0,0.1,Male,asymptomatic,FALSE,normal,FALSE,missing,0,0.29
+0.75,56.0,124.0,227.0,139.0,0.1,Male,asymptomatic,FALSE,normal,FALSE,missing,0,0.49
+0.875,59.0,125.0,230.0,133.0,0.2,Male,asymptomatic,FALSE,normal,missing,missing,1,0.692
+1.0,62.0,127.0,234.0,129.0,0.2,Male,asymptomatic,FALSE,st-t abnormality,missing,missing,1,0.832

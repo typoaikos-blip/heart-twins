@@ -1,0 +1,13 @@
+# full research environment (all stages + notebook + report)
+-r requirements-api.txt
+matplotlib==3.11.2
+torch==2.15.0
+umap-learn==0.6.0
+mlflow==3.18.1
+reportlab==5.0.1
+httpx==0.29.0
+pytest==9.1.1
+ruff==0.17.7
+nbformat
+nbclient
+ipykernel

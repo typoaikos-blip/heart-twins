@@ -1,0 +1,92 @@
+{
+  "n": 920,
+  "disease_rate": 0.553,
+  "by_hospital": {
+    "size": {
+      "Cleveland": 304,
+      "Hungary": 293,
+      "Switzerland": 123,
+      "VA Long Beach": 200
+    },
+    "mean": {
+      "Cleveland": 0.457,
+      "Hungary": 0.362,
+      "Switzerland": 0.935,
+      "VA Long Beach": 0.745
+    }
+  },
+  "by_sex": {
+    "size": {
+      "Female": 194,
+      "Male": 726
+    },
+    "mean": {
+      "Female": 0.258,
+      "Male": 0.632
+    }
+  },
+  "by_age_band": {
+    "size": {
+      "45-54": 294,
+      "55-64": 345,
+      "65+": 103,
+      "<45": 178
+    },
+    "mean": {
+      "45-54": 0.473,
+      "55-64": 0.696,
+      "65+": 0.699,
+      "<45": 0.326
+    }
+  },
+  "missing_raw_by_hospital": {
+    "trestbps": {
+      "Cleveland": 0.0,
+      "Hungary": 0.0,
+      "Switzerland": 0.02,
+      "VA Long Beach": 0.28
+    },
+    "chol": {
+      "Cleveland": 0.0,
+      "Hungary": 0.08,
+      "Switzerland": 1.0,
+      "VA Long Beach": 0.28
+    },
+    "fbs": {
+      "Cleveland": 0.0,
+      "Hungary": 0.03,
+      "Switzerland": 0.61,
+      "VA Long Beach": 0.04
+    },
+    "thalch": {
+      "Cleveland": 0.0,
+      "Hungary": 0.0,
+      "Switzerland": 0.01,
+      "VA Long Beach": 0.26
+    },
+    "oldpeak": {
+      "Cleveland": 0.0,
+      "Hungary": 0.0,
+      "Switzerland": 0.05,
+      "VA Long Beach": 0.28
+    },
+    "slope": {
+      "Cleveland": 0.0,
+      "Hungary": 0.65,
+      "Switzerland": 0.14,
+      "VA Long Beach": 0.51
+    },
+    "ca": {
+      "Cleveland": 0.02,
+      "Hungary": 0.99,
+      "Switzerland": 0.96,
+      "VA Long Beach": 0.99
+    },
+    "thal": {
+      "Cleveland": 0.01,
+      "Hungary": 0.9,
+      "Switzerland": 0.42,
+      "VA Long Beach": 0.83
+    }
+  }
+}
