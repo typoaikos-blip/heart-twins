@@ -1,7 +1,5 @@
 # Use of AI tools
 
-The course rules allow AI tools if their use is stated. This project was produced with the help of an AI
-assistant (Claude, Anthropic).
 
 **Where and how it was used**
 - Code: the assistant drafted the scripts in `src/`, the API in `app/`, the tests, the Dockerfile and the CI workflow.
